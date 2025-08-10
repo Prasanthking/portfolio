@@ -1,0 +1,87 @@
+body{
+    
+    /* background-color: rgb(154, 222, 231); */
+    background-image: url("https://wallpapers.com/images/featured/light-blue-aesthetic-laptop-71oypz6sl5jwiln1.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    scroll-behavior: initial;
+    display: block;
+    overflow: hidden;
+    align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    h1{
+        font-family: "Playwrite AU NSW", cursive;
+        font-optical-sizing: auto;
+        font-weight: bold;
+        font-style: normal;
+        margin-bottom: 0;
+        text-align: center;
+    }
+}
+.container{
+    border-radius: 70px;
+    background-color: white;
+    margin: 20px 120px;
+    width: 80%;
+    height: 500px;
+    border-style: solid black;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    
+}
+.container-left{
+    padding: 40px 20px;
+    background: linear-gradient(45deg,rgba(252, 232, 119, 1) 0%, rgba(255, 230, 87, 1) 48%, rgba(255, 217, 0, 1) 100%);
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;width: 40%;
+    border-top-left-radius: 70px;
+    border-bottom-left-radius: 70px;
+}
+.container-right{
+    padding: 10px 20px;
+    background-color: black;
+    color: rgb(235, 212, 85);
+    width: 100%;
+    border-top-right-radius: 70px;
+    border-bottom-right-radius: 70px;
+}
+.role{
+    padding: 9px;
+    text-align: center;
+    &:last-child{
+        padding-top: 63px;
+    }
+}
+.role-info{
+    padding: 10px;
+    font-size: 20px;
+}
+.red:hover{
+  color:red;
+  font-size: large;
+}
+.rolename{
+    font-weight: bolder;
+    font-size: 23px;
+}
+.companyname{
+    font-size: 23px;
+    font-weight: bolder;
+}
+.description{
+    font-size: medium;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    align-items: space-between;
+    padding: 0% 30px;
+    img{
+        margin: 0px 30px;
+        width:70%; 
+        height:70%;
+    }
+}

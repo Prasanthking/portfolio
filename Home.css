@@ -1,0 +1,112 @@
+body{
+    /* background-color: rgb(154, 222, 231); */
+    background-image: url("https://wallpapers.com/images/featured/light-blue-aesthetic-laptop-71oypz6sl5jwiln1.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    scroll-behavior: initial;
+    display: block;
+    overflow: hidden;
+    align-items: center;
+}
+.outer{
+border-radius: 70px;
+background-color: white;
+margin: 100px 120px;
+width: 80%;
+height: 500px;
+border-style: solid black;
+display: flex;
+flex-direction: row;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+z-index: 0;
+}
+.black{
+    background-color: black;
+    margin: 0%;
+    border-top-left-radius: 70px;
+    border-bottom-left-radius: 70px;
+    padding: 20px;
+}
+a{
+    display: flex;
+    flex-direction: column ;
+    text-decoration: none;
+    padding: 21px 27px;
+    font-size: 20px;
+    border-bottom: 1px solid white;
+    color: white; 
+}
+.letter{
+    letter-spacing: 15px;
+}
+a:hover{
+    color: #ebd455;
+    font-size: 23px;
+    background-color: rgb(95, 94, 94);
+    letter-spacing: 2px;
+    transition: background-color 0.2s, font-size 0.2s, color 0.2s;
+}
+.white{
+    background: linear-gradient(45deg,rgba(252, 232, 119, 1) 0%, rgba(255, 230, 87, 1) 48%, rgba(255, 217, 0, 1) 100%);
+    border-top-right-radius: 70px;
+    border-bottom-right-radius: 70px;
+    padding: 10px 12px;
+    h1 {
+        padding: 10px 0px;
+        letter-spacing: 3px;
+    }
+}
+.space{
+    letter-spacing: 6px;
+}
+.padding{
+    padding: 20px 10px;
+    font-family: cursive;
+    text-align: justify;
+    font-size: 25px;
+}
+button{
+    background-color: rgb(154, 222, 231);
+    color:black;
+    margin: 0px 240px;
+    padding: 5px;
+    border: none;
+    width: 100px;
+    font-weight: bolder;
+}
+button:hover{
+    color:gold;
+    background-color: black;
+    padding: 7px;
+    transition: padding 0.3s;
+}
+.loader{
+
+    display: none;
+    border: 16px solid blue;
+    border-radius: 80px;
+    border-top:16px solid rgb(255, 249, 217);
+    width: 100px;
+    height: 100px;
+    animation: spin 1s linear infinite;
+}
+.chat-options{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: space-between;
+}
+@keyframes spin {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+    
+}
+.rose:hover{
+    color: rgb(224, 89, 179);
+    transition: color 0.3s;
+}
+.blue:hover{
+    color:rgb(72, 72, 216);
+    transition: color 0.3s;
+}

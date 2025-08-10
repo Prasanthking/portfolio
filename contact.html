@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="contact.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="logo.png">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Contact ME</title>
+  </head>
+  <body>
+    <main>
+      <div class="letschat">
+        <h1>LET'S CHAT</h1>
+        <div class="align">
+          <p>Email id:</p>
+          <p>Sarkunamprasanth001@gmail.com</p>
+          <p>Contact:</p>
+          <p>+91 8220067623</p>
+          <p>LinkedIn:</p>
+          <p>Prasanth_S</p>
+          <p>Instagram:</p>
+          <p>_naanshinchan_</p>
+        </div>
+      </div>
+      <div class="forms">
+        <h1 style="color: white">CONTACT</h1>
+        <a href="Home.html"
+          ><i
+            class="fa fa-home"
+            style="color: white; float: right; font-size: 30px; margin: -55px 70px"
+          ></i
+        ></a>
+        <p
+          style="
+            color: red;
+            text-align: left;
+            padding-left: 10px;
+            font-size: smaller;
+          "
+          title="required"
+        >
+          *required
+        </p>
+        <form class="information">
+          <input type="text" placeholder="Name*" id="name" required class="tech" />
+          <input type="Email" placeholder="Email*" id="email" class="tech" />
+          <input
+            type="text"
+            placeholder="Company name*"
+            required
+            class="tech"
+            id="company"
+          />
+          <input
+            type="number"
+            placeholder="phone number*"
+            required
+            minlength="10"
+            maxlength="10"
+            class="tech"
+            id="phone"
+          />
+          <textarea
+            placeholder="Message me"
+            cols="100px "
+            rows="10px"
+            class="tech"
+            id="message"
+          ></textarea>
+          <input type="submit" value="Send" class="tech" />
+        </form>
+      </div>
+    </main>
+    <script>
+        function sendEmail(){
+
+        }
+    </script>
+  </body>
+</html>

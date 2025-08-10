@@ -1,0 +1,64 @@
+body{
+    
+    /* background-color: rgb(154, 222, 231); */
+    background-image: url("https://wallpapers.com/images/featured/light-blue-aesthetic-laptop-71oypz6sl5jwiln1.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+main{
+border-radius: 70px;
+background-color: rgb(255, 255, 255);
+margin: 30px 120px;
+width: 80%;
+height: 600px;
+border-style: solid black;
+display: flex;
+flex-direction: row;
+box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+}
+.letschat{
+    background-color: rgb(235, 212, 85);
+    border-top-left-radius: 70px;
+    border-bottom-left-radius: 70px;
+    padding: 30px 20px;
+
+}
+p{
+    text-align: center;
+    padding: 1px;
+}
+.align{
+    margin: 70px 10px;
+    
+}
+h1{
+    text-align: center;
+    padding-top: 20px;
+}
+.forms{
+    background-color: black;
+    width: 100%;
+    padding-right: 10px;
+    border-top-right-radius: 70px;
+    border-bottom-right-radius: 70px;
+
+}
+.information{
+    display: flex;
+    flex-direction: column;
+}
+.tech{
+    padding: 8px;
+    margin: 5px 20px;
+    border-radius: 30px;
+    width: 90%;
+}
+.tech:hover{
+    background-color: rgb(229, 240, 206);
+    padding:9px;   
+}
+.tech:focus{
+    color: rgb(8, 14, 19);
+    background-color: rgb(107, 138, 136);
+}
